@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0b0f14;
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+}
+
+.logo {
+  width: 35px;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand {
+  color: orange;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+ background-image: url("../public/bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  max-width: 500px;
+  text-align: center;
+  background: rgba(0,0,0,0.5);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.hero-logo {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #2f6fed;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+/* SEÇÕES */
+section {
+  min-height: 120vh; /* 🔥 ISSO RESOLVE */
+  padding: 120px 20px 60px;
+}
+
+/* SERVICES */
+.services {
+  background: #0f172a;
+}
+
+.services-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background: #141a20;
+  padding: 30px;
+  border-radius: 12px;
+  width: 260px;
+}
+
+/* OUTRAS SEÇÕES */
+#solucoes {
+  background: #111827;
+}
+
+#contato {
+  background: #020617;
+}
+
+/* SCROLL SUAVE */
+html {
+  scroll-behavior: smooth;
+}
